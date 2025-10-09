@@ -60,7 +60,7 @@ async function getsongs(folder) {
 }
 
 function playMusic(track,pause=false) {
-  currentSong.src = `/${currfolder}/` + track;   
+  currentSong.src = `${currfolder}/${track}`;   
   if(!pause){
    
       currentSong.play();
@@ -194,4 +194,5 @@ Array.from(document.getElementsByClassName("card")).forEach(e => {
 }
 
 main();     
+
 
